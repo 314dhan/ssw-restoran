@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SSW Restaurant Vocabulary - Kotoba Master</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Sawarabi+Mincho&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <span class="kanji">割烹</span>
+            <h1>Kotoba Master</h1>
+            <p>SSW Restaurant Exam Prep</p>
+        </div>
+        <nav>
+            <button id="nav-home" class="active">Home</button>
+            <button id="nav-flashcards">Flashcards</button>
+            <button id="nav-quiz">Quiz</button>
+        </nav>
+    </header>
+
+    <main id="app">
+        <!-- Home / Category View -->
+        <section id="view-home" class="view">
+            <div class="search-container">
+                <input type="text" id="search-bar" placeholder="Search vocabulary (Japanese, Romaji, or Meaning)...">
+            </div>
+            <div class="category-grid" id="category-list">
+                <!-- Categories will be loaded here -->
+            </div>
+            <div id="search-results" class="search-results hidden">
+                <!-- Search results will be loaded here -->
+            </div>
+        </section>
+
+        <!-- Flashcard View -->
+        <section id="view-flashcards" class="view hidden">
+            <div class="control-panel">
+                <select id="flashcard-category">
+                    <option value="all">All Categories</option>
+                </select>
+                <div class="progress-text">Card <span id="current-card-index">1</span> of <span id="total-cards">0</span></div>
+            </div>
+            <div class="flashcard-container">
+                <div class="flashcard" id="flashcard">
+                    <div class="flashcard-front">
+                        <h2 class="jp-text" id="fc-front-jp">...</h2>
+                        <p class="romaji-text" id="fc-front-rm">...</p>
+                    </div>
+                    <div class="flashcard-back">
+                        <h2 class="id-text" id="fc-back-id">...</h2>
+                        <div class="example-box">
+                            <p class="example-jp" id="fc-example-jp"></p>
+                            <p class="example-id" id="fc-example-id"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="flashcard-controls">
+                <button id="prev-btn" class="secondary">Previous</button>
+                <button id="flip-btn" class="primary">Flip</button>
+                <button id="next-btn" class="secondary">Next</button>
+            </div>
+        </section>
+
+        <!-- Quiz View -->
+        <section id="view-quiz" class="view hidden">
+            <div id="quiz-setup">
+                <h2>Ready for a quiz?</h2>
+                <p>Choose a category and number of questions.</p>
+                <div class="quiz-config-row">
+                    <select id="quiz-category">
+                        <option value="all">All Categories</option>
+                    </select>
+                    <div class="question-count-input">
+                        <label for="quiz-question-count">Questions:</label>
+                        <input type="number" id="quiz-question-count" value="10" min="1" max="200">
+                        <span id="quiz-max-hint" style="font-size: 0.8rem; color: #666; display: block; margin-top: 4px;">(Max: 200)</span>
+                    </div>
+                </div>
+                <button id="start-quiz-btn" class="primary">Start Quiz</button>
+            </div>
+            <div id="quiz-game" class="hidden">
+                <div class="quiz-header">
+                    <span id="quiz-progress">Question 1/10</span>
+                    <span id="quiz-score">Score: 0</span>
+                </div>
+                <div class="question-container">
+                    <h2 id="quiz-question-text">...</h2>
+                    <div class="options-grid" id="quiz-options">
+                        <!-- Options will be loaded here -->
+                    </div>
+                </div>
+                <div id="quiz-feedback" class="hidden"></div>
+                <button id="quiz-next-btn" class="primary hidden">Next Question</button>
+            </div>
+            <div id="quiz-results" class="hidden">
+                <h2>Quiz Complete!</h2>
+                <p id="final-score-text">You scored 0 out of 10.</p>
+                <button id="restart-quiz-btn" class="primary">Try Again</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 SSW Restaurant Exam Preparation. Irasshaimase!</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

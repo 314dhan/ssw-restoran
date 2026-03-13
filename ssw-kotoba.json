@@ -1,0 +1,704 @@
+{
+  "metadata": {
+    "title": "SSW Restaurant Vocabulary Database",
+    "description": "Kosakata untuk ujian SSW bidang restoran/food service",
+    "version": "1.0",
+    "total_categories": 12,
+    "total_vocab": 200
+  },
+  "categories": [
+    {
+      "id": 1,
+      "name": "Greetings & Hospitality",
+      "description": "Salam dan frasa keramahan",
+      "vocabularies": [
+        {
+          "japanese": "いらっしゃいませ",
+          "romaji": "irasshaimase",
+          "indonesian": "Selamat datang",
+          "example": "いらっしゃいませ、何名様ですか？",
+          "example_translation": "Selamat datang, untuk berapa orang?"
+        },
+        {
+          "japanese": "ありがとうございます",
+          "romaji": "arigatou gozaimasu",
+          "indonesian": "Terima kasih",
+          "example": "ご来店ありがとうございます",
+          "example_translation": "Terima kasih telah datang ke toko kami"
+        },
+        {
+          "japanese": "申し訳ございません",
+          "romaji": "moushiwake gozaimasen",
+          "indonesian": "Maaf (formal)",
+          "example": "申し訳ございません、ただ今満席です",
+          "example_translation": "Maaf, saat ini penuh"
+        },
+        {
+          "japanese": "かしこまりました",
+          "romaji": "kashikomarimashita",
+          "indonesian": "Baik, mengerti",
+          "example": "かしこまりました、少々お待ちください",
+          "example_translation": "Baik, mohon tunggu sebentar"
+        },
+        {
+          "japanese": "お待たせしました",
+          "romaji": "omatase shimashita",
+          "indonesian": "Maaf telah menunggu",
+          "example": "お待たせしました、ご注文の品です",
+          "example_translation": "Maaf menunggu, ini pesanan Anda"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Customer Interaction",
+      "description": "Interaksi dengan pelanggan",
+      "vocabularies": [
+        {
+          "japanese": "何名様",
+          "romaji": "nanmei sama",
+          "indonesian": "Berapa orang",
+          "example": "何名様ですか？",
+          "example_translation": "Untuk berapa orang?"
+        },
+        {
+          "japanese": "ご注文",
+          "romaji": "gochuumon",
+          "indonesian": "Pesanan",
+          "example": "ご注文はお決まりですか？",
+          "example_translation": "Apakah pesanan sudah ditentukan?"
+        },
+        {
+          "japanese": "お会計",
+          "romaji": "okaikei",
+          "indonesian": "Pembayaran",
+          "example": "お会計は別々ですか？",
+          "example_translation": "Pembayarannya dipisah?"
+        },
+        {
+          "japanese": "おすすめ",
+          "romaji": "osusume",
+          "indonesian": "Rekomendasi",
+          "example": "本日のおすすめはこちらです",
+          "example_translation": "Rekomendasi hari ini adalah ini"
+        },
+        {
+          "japanese": "おかわり",
+          "romaji": "okawari",
+          "indonesian": "Tambah (makan/minum)",
+          "example": "おかわりはいかがですか？",
+          "example_translation": "Bagaimana dengan tambahannya?"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Menu Items",
+      "description": "Item menu dan makanan",
+      "vocabularies": [
+        {
+          "japanese": "前菜",
+          "romaji": "zensai",
+          "indonesian": "Makanan pembuka",
+          "example": "前菜は何にしますか？",
+          "example_translation": "Mau makanan pembuka apa?"
+        },
+        {
+          "japanese": "スープ",
+          "romaji": "suupu",
+          "indonesian": "Sup",
+          "example": "本日のスープはかぼちゃです",
+          "example_translation": "Sup hari ini adalah labu"
+        },
+        {
+          "japanese": "サラダ",
+          "romaji": "sarada",
+          "indonesian": "Salad",
+          "example": "サラダのドレッシングは何がありますか？",
+          "example_translation": "Apa saja dressing saladnya?"
+        },
+        {
+          "japanese": "メインディッシュ",
+          "romaji": "mein dissyu",
+          "indonesian": "Makanan utama",
+          "example": "メインディッシュはお肉かお魚から選べます",
+          "example_translation": "Makanan utama bisa pilih daging atau ikan"
+        },
+        {
+          "japanese": "デザート",
+          "romaji": "dezaato",
+          "indonesian": "Makanan penutup",
+          "example": "デザートは別料金です",
+          "example_translation": "Makanan penutup terpisah biayanya"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Japanese Food",
+      "description": "Makanan khas Jepang",
+      "vocabularies": [
+        {
+          "japanese": "寿司",
+          "romaji": "sushi",
+          "indonesian": "Sushi",
+          "example": "寿司ネタは新鮮です",
+          "example_translation": "Bahan sushi segar"
+        },
+        {
+          "japanese": "刺身",
+          "romaji": "sashimi",
+          "indonesian": "Sashimi",
+          "example": "刺身盛り合わせをください",
+          "example_translation": "Tolong sashimi campuran"
+        },
+        {
+          "japanese": "天ぷら",
+          "romaji": "tempura",
+          "indonesian": "Tempura",
+          "example": "天ぷらは塩か天つゆで食べます",
+          "example_translation": "Tempura dimakan dengan garam atau saus tempura"
+        },
+        {
+          "japanese": "ラーメン",
+          "romaji": "raamen",
+          "indonesian": "Ramen",
+          "example": "ラーメンのスープの種類は何ですか？",
+          "example_translation": "Apa jenis sup ramennya?"
+        },
+        {
+          "japanese": "うどん",
+          "romaji": "udon",
+          "indonesian": "Udon",
+          "example": "うどんは温かいのと冷たいのがあります",
+          "example_translation": "Udon ada yang panas dan dingin"
+        },
+        {
+          "japanese": "そば",
+          "romaji": "soba",
+          "indonesian": "Soba",
+          "example": "ざるそばを注文しました",
+          "example_translation": "Saya pesan soba dingin"
+        },
+        {
+          "japanese": "丼物",
+          "romaji": "donburi mono",
+          "indonesian": "Mangkuk nasi dengan topping",
+          "example": "親子丼とカツ丼があります",
+          "example_translation": "Ada oyako don dan katsu don"
+        },
+        {
+          "japanese": "味噌汁",
+          "romaji": "misoshiru",
+          "indonesian": "Sup miso",
+          "example": "味噌汁は毎日変わります",
+          "example_translation": "Sup miso berganti setiap hari"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Beverages",
+      "description": "Minuman",
+      "vocabularies": [
+        {
+          "japanese": "お冷",
+          "romaji": "ohiya",
+          "indonesian": "Air putih",
+          "example": "お冷をお願いします",
+          "example_translation": "Tolong air putih"
+        },
+        {
+          "japanese": "お茶",
+          "romaji": "ocha",
+          "indonesian": "Teh",
+          "example": "お茶のおかわりをください",
+          "example_translation": "Tolong tambah teh"
+        },
+        {
+          "japanese": "コーヒー",
+          "romaji": "koohii",
+          "indonesian": "Kopi",
+          "example": "コーヒーはホットとアイスがあります",
+          "example_translation": "Kopi ada panas dan dingin"
+        },
+        {
+          "japanese": "生ビール",
+          "romaji": "nama biiru",
+          "indonesian": "Bir draft",
+          "example": "生ビールを２つください",
+          "example_translation": "Tolong 2 bir draft"
+        },
+        {
+          "japanese": "日本酒",
+          "romaji": "nihonshu",
+          "indonesian": "Sake",
+          "example": "日本酒は冷やと熱燗があります",
+          "example_translation": "Sake ada dingin dan hangat"
+        },
+        {
+          "japanese": "ワイン",
+          "romaji": "wain",
+          "indonesian": "Anggur",
+          "example": "ワインリストを見せてください",
+          "example_translation": "Tolong lihat daftar anggur"
+        },
+        {
+          "japanese": "ソフトドリンク",
+          "romaji": "sofuto dorinku",
+          "indonesian": "Minuman ringan",
+          "example": "ソフトドリンクの種類は何がありますか？",
+          "example_translation": "Apa saja jenis minuman ringannya?"
+        },
+        {
+          "japanese": "ウーロン茶",
+          "romaji": "uuron cha",
+          "indonesian": "Teh oolong",
+          "example": "ウーロン茶をください",
+          "example_translation": "Tolong teh oolong"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Utensils & Equipment",
+      "description": "Alat makan dan perlengkapan",
+      "vocabularies": [
+        {
+          "japanese": "箸",
+          "romaji": "hashi",
+          "indonesian": "Sumpit",
+          "example": "お箸をお願いします",
+          "example_translation": "Tolong sumpit"
+        },
+        {
+          "japanese": "スプーン",
+          "romaji": "supuun",
+          "indonesian": "Sendok",
+          "example": "子供用のスプーンはありますか？",
+          "example_translation": "Ada sendok untuk anak-anak?"
+        },
+        {
+          "japanese": "フォーク",
+          "romaji": "fooku",
+          "indonesian": "Garpu",
+          "example": "フォークを忘れました",
+          "example_translation": "Lupa bawa garpu"
+        },
+        {
+          "japanese": "ナイフ",
+          "romaji": "naifu",
+          "indonesian": "Pisau",
+          "example": "ステーキ用のナイフをください",
+          "example_translation": "Tolong pisau untuk steak"
+        },
+        {
+          "japanese": "お皿",
+          "romaji": "osara",
+          "indonesian": "Piring",
+          "example": "お皿を下げてもいいですか？",
+          "example_translation": "Boleh piringnya saya ambil?"
+        },
+        {
+          "japanese": "コップ",
+          "romaji": "koppu",
+          "indonesian": "Gelas",
+          "example": "コップが足りません",
+          "example_translation": "Gelasnya kurang"
+        },
+        {
+          "japanese": "グラス",
+          "romaji": "gurasu",
+          "indonesian": "Gelas (untuk alkohol)",
+          "example": "ワイングラスをお願いします",
+          "example_translation": "Tolong gelas wine"
+        },
+        {
+          "japanese": "おしぼり",
+          "romaji": "oshibori",
+          "indonesian": "Handuk basah",
+          "example": "おしぼりをお持ちしました",
+          "example_translation": "Saya bawa handuk basah"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Food Preparation",
+      "description": "Persiapan makanan",
+      "vocabularies": [
+        {
+          "japanese": "切る",
+          "romaji": "kiru",
+          "indonesian": "Memotong",
+          "example": "野菜を細かく切ってください",
+          "example_translation": "Tolong potong sayuran kecil-kecil"
+        },
+        {
+          "japanese": "焼く",
+          "romaji": "yaku",
+          "indonesian": "Memanggang/membakar",
+          "example": "魚を焼いています",
+          "example_translation": "Sedang membakar ikan"
+        },
+        {
+          "japanese": "煮る",
+          "romaji": "niru",
+          "indonesian": "Merebus",
+          "example": "肉を柔らかくなるまで煮る",
+          "example_translation": "Rebus daging sampai empuk"
+        },
+        {
+          "japanese": "揚げる",
+          "romaji": "ageru",
+          "indonesian": "Menggoreng",
+          "example": "天ぷらを揚げる",
+          "example_translation": "Menggoreng tempura"
+        },
+        {
+          "japanese": "蒸す",
+          "romaji": "musu",
+          "indonesian": "Mengukus",
+          "example": "茶碗蒸しを蒸しています",
+          "example_translation": "Sedang mengukus chawanmushi"
+        },
+        {
+          "japanese": "和える",
+          "romaji": "aeru",
+          "indonesian": "Mencampur dengan saus",
+          "example": "ごま和えを作ってください",
+          "example_translation": "Tolong buat goma-ae"
+        },
+        {
+          "japanese": "盛り付ける",
+          "romaji": "moritsukeru",
+          "indonesian": "Menata di piring",
+          "example": "きれいに盛り付けてください",
+          "example_translation": "Tolong tata dengan cantik di piring"
+        },
+        {
+          "japanese": "下ごしらえ",
+          "romaji": "shitagoshirae",
+          "indonesian": "Persiapan awal",
+          "example": "野菜の下ごしらえをしておいて",
+          "example_translation": "Siapkan sayurannya dulu"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Kitchen Equipment",
+      "description": "Peralatan dapur",
+      "vocabularies": [
+        {
+          "japanese": "包丁",
+          "romaji": "houchou",
+          "indonesian": "Pisau dapur",
+          "example": "包丁を研いでください",
+          "example_translation": "Tolong asah pisau"
+        },
+        {
+          "japanese": "まな板",
+          "romaji": "manaita",
+          "indonesian": "Talenan",
+          "example": "まな板を洗ってください",
+          "example_translation": "Tolong cuci talenan"
+        },
+        {
+          "japanese": "鍋",
+          "romaji": "nabe",
+          "indonesian": "Panci",
+          "example": "大きい鍋はどこですか？",
+          "example_translation": "Di mana panci besar?"
+        },
+        {
+          "japanese": "フライパン",
+          "romaji": "furaipan",
+          "indonesian": "Wajan penggorengan",
+          "example": "フライパンに油をひいて",
+          "example_translation": "Kasih minyak di wajan"
+        },
+        {
+          "japanese": "オーブン",
+          "romaji": "oobun",
+          "indonesian": "Oven",
+          "example": "オーブンを予熱しておいて",
+          "example_translation": "Panaskan oven dulu"
+        },
+        {
+          "japanese": "冷蔵庫",
+          "romaji": "reizouko",
+          "indonesian": "Kulkas",
+          "example": "冷蔵庫に材料を入れてください",
+          "example_translation": "Tolong masukkan bahan ke kulkas"
+        },
+        {
+          "japanese": "冷凍庫",
+          "romaji": "reitouko",
+          "indonesian": "Freezer",
+          "example": "冷凍庫の氷が足りない",
+          "example_translation": "Es di freezer kurang"
+        },
+        {
+          "japanese": "電子レンジ",
+          "romaji": "denshi renji",
+          "indonesian": "Microwave",
+          "example": "電子レンジで温めてください",
+          "example_translation": "Tolong panaskan di microwave"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Taste & Texture",
+      "description": "Rasa dan tekstur",
+      "vocabularies": [
+        {
+          "japanese": "甘い",
+          "romaji": "amai",
+          "indonesian": "Manis",
+          "example": "このケーキは甘すぎます",
+          "example_translation": "Kue ini terlalu manis"
+        },
+        {
+          "japanese": "辛い",
+          "romaji": "karai",
+          "indonesian": "Pedas",
+          "example": "辛さを控えめにしてください",
+          "example_translation": "Tolong kurangi pedasnya"
+        },
+        {
+          "japanese": "塩辛い",
+          "romaji": "shiokarai",
+          "indonesian": "Asin",
+          "example": "このスープは塩辛いです",
+          "example_translation": "Sup ini asin"
+        },
+        {
+          "japanese": "酸っぱい",
+          "romaji": "suppai",
+          "indonesian": "Asam",
+          "example": "酢の物は酸っぱいです",
+          "example_translation": "Sunomono rasanya asam"
+        },
+        {
+          "japanese": "苦い",
+          "romaji": "nigai",
+          "indonesian": "Pahit",
+          "example": "ゴーヤは苦い野菜です",
+          "example_translation": "Pare adalah sayuran pahit"
+        },
+        {
+          "japanese": "熱い",
+          "romaji": "atsui",
+          "indonesian": "Panas (suhu)",
+          "example": "熱いうちに食べてください",
+          "example_translation": "Makanlah selagi panas"
+        },
+        {
+          "japanese": "冷たい",
+          "romaji": "tsumetai",
+          "indonesian": "Dingin",
+          "example": "ビールは冷たいほうがいい",
+          "example_translation": "Bir lebih enak dingin"
+        },
+        {
+          "japanese": "柔らかい",
+          "romaji": "yawarakai",
+          "indonesian": "Empuk",
+          "example": "この肉は柔らかいです",
+          "example_translation": "Daging ini empuk"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Allergies & Dietary",
+      "description": "Alergi dan diet khusus",
+      "vocabularies": [
+        {
+          "japanese": "アレルギー",
+          "romaji": "arerugii",
+          "indonesian": "Alergi",
+          "example": "食物アレルギーがあります",
+          "example_translation": "Saya punya alergi makanan"
+        },
+        {
+          "japanese": "卵アレルギー",
+          "romaji": "tamago arerugii",
+          "indonesian": "Alergi telur",
+          "example": "卵アレルギーのお客様です",
+          "example_translation": "Pelanggan dengan alergi telur"
+        },
+        {
+          "japanese": "小麦アレルギー",
+          "romaji": "komugi arerugii",
+          "indonesian": "Alergi gandum",
+          "example": "小麦アレルギーなので、パンは食べられません",
+          "example_translation": "Karena alergi gandum, tidak bisa makan roti"
+        },
+        {
+          "japanese": "乳アレルギー",
+          "romaji": "nyuu arerugii",
+          "indonesian": "Alergi susu",
+          "example": "乳アレルギーの方用のメニューはありますか？",
+          "example_translation": "Ada menu untuk yang alergi susu?"
+        },
+        {
+          "japanese": "ベジタリアン",
+          "romaji": "bejitarian",
+          "indonesian": "Vegetarian",
+          "example": "ベジタリアンメニューはありますか？",
+          "example_translation": "Ada menu vegetarian?"
+        },
+        {
+          "japanese": "ハラール",
+          "romaji": "haraaru",
+          "indonesian": "Halal",
+          "example": "ハラール認証の肉を使っています",
+          "example_translation": "Menggunakan daging bersertifikat halal"
+        },
+        {
+          "japanese": "含まれる",
+          "romaji": "fukumareru",
+          "indonesian": "Mengandung",
+          "example": "この料理に卵は含まれますか？",
+          "example_translation": "Apakah makanan ini mengandung telur?"
+        },
+        {
+          "japanese": "除去する",
+          "romaji": "jokyo suru",
+          "indonesian": "Menghilangkan/mengecualikan",
+          "example": "玉ねぎを除去できますか？",
+          "example_translation": "Bisa tidak pakai bawang?"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Cleaning & Sanitation",
+      "description": "Kebersihan dan sanitasi",
+      "vocabularies": [
+        {
+          "japanese": "消毒",
+          "romaji": "shoudoku",
+          "indonesian": "Disinfeksi",
+          "example": "手を消毒してください",
+          "example_translation": "Tolong disinfeksi tangan"
+        },
+        {
+          "japanese": "洗浄",
+          "romaji": "senjou",
+          "indonesian": "Pencucian",
+          "example": "食器を洗浄機に入れて",
+          "example_translation": "Masukkan piring ke mesin cuci"
+        },
+        {
+          "japanese": "除菌",
+          "romaji": "jokin",
+          "indonesian": "Sterilisasi",
+          "example": "除菌シートで拭いてください",
+          "example_translation": "Tolong lap dengan tisu steril"
+        },
+        {
+          "japanese": "ゴミ捨て",
+          "romaji": "gomisute",
+          "indonesian": "Membuang sampah",
+          "example": "ゴミ捨ては午後10時です",
+          "example_translation": "Buang sampah jam 10 malam"
+        },
+        {
+          "japanese": "分別",
+          "romaji": "bunbetsu",
+          "indonesian": "Pemisahan (sampah)",
+          "example": "ゴミの分別をしっかりして",
+          "example_translation": "Pisahkan sampah dengan benar"
+        },
+        {
+          "japanese": "換気",
+          "romaji": "kanki",
+          "indonesian": "Ventilasi",
+          "example": "換気をしてください",
+          "example_translation": "Tolong ventilasi ruangan"
+        },
+        {
+          "japanese": "清掃",
+          "romaji": "seisou",
+          "indonesian": "Pembersihan",
+          "example": "トイレの清掃をお願いします",
+          "example_translation": "Tolong bersihkan toilet"
+        },
+        {
+          "japanese": "拭く",
+          "romaji": "fuku",
+          "indonesian": "Mengelap",
+          "example": "テーブルを拭いてください",
+          "example_translation": "Tolong lap meja"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Payment & Billing",
+      "description": "Pembayaran dan tagihan",
+      "vocabularies": [
+        {
+          "japanese": "お会計",
+          "romaji": "okaikei",
+          "indonesian": "Tagihan",
+          "example": "お会計をお願いします",
+          "example_translation": "Tolong tagihannya"
+        },
+        {
+          "japanese": "現金",
+          "romaji": "genkin",
+          "indonesian": "Tunai",
+          "example": "現金で払います",
+          "example_translation": "Bayar tunai"
+        },
+        {
+          "japanese": "クレジットカード",
+          "romaji": "kurejitto kaado",
+          "indonesian": "Kartu kredit",
+          "example": "クレジットカードは使えますか？",
+          "example_translation": "Bisa pakai kartu kredit?"
+        },
+        {
+          "japanese": "電子マネー",
+          "romaji": "denshi manee",
+          "indonesian": "Uang elektronik",
+          "example": "電子マネーでお願いします",
+          "example_translation": "Tolong dengan uang elektronik"
+        },
+        {
+          "japanese": "領収書",
+          "romaji": "ryoushuusho",
+          "indonesian": "Kwitansi",
+          "example": "領収書をください",
+          "example_translation": "Tolong kwitansinya"
+        },
+        {
+          "japanese": "お釣り",
+          "romaji": "otsuri",
+          "indonesian": "Kembalian",
+          "example": "お釣りは結構です",
+          "example_translation": "Kembaliannya tidak usah"
+        },
+        {
+          "japanese": "割り勘",
+          "romaji": "warikan",
+          "indonesian": "Bayar sendiri-sendiri",
+          "example": "割り勘にしましょう",
+          "example_translation": "Mari bayar sendiri-sendiri"
+        },
+        {
+          "japanese": "消費税",
+          "romaji": "shouhizei",
+          "indonesian": "Pajak konsumsi",
+          "example": "消費税は別です",
+          "example_translation": "Pajak tidak termasuk"
+        }
+      ]
+    }
+  ]
+}
